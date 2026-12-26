@@ -11,6 +11,16 @@ commit lists the underlying source commits.
 
 ## Unreleased
 
+### Documentation
+
+- **AI assistance notice.** Added a prominent disclosure to the top of
+  `README.md` and a matching `AI-NOTICE.md`: this repository was created and
+  is maintained with substantial assistance from AI coding agents (large
+  language models) under human direction, covering scripts, tooling,
+  documentation, commit messages, and release materials. Upstream sources
+  remain the work of their original authors under their own licenses. No
+  build logic or shipped image content changed.
+
 ### Mirror
 
 - **[MIRROR-AUTO]** Image builds no longer hardcode `repo-default.voidlinux.org`
